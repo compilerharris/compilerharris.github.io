@@ -38,7 +38,7 @@ A modern, interactive personal portfolio built with **HTML, CSS, and JavaScript*
 portfolio/
 │── index.html
 │── style.css
-│── main.js
+│── script.js
 │── assets/
 │   │── avatar.jpg
 │   │── portrait.jpg
