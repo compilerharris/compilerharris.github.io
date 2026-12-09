@@ -717,6 +717,12 @@
     </div>
   </dialog>
 
-  <script src="main.js"></script>
+  <script src="script.js"></script>
+  <script>
+    if (!window.__hsBooted) {
+      document.documentElement.classList.add("motion-off");
+      document.documentElement.classList.remove("is-loading");
+    }
+  </script>
 </body>
 </html>
