@@ -1555,6 +1555,15 @@ dialog[open] {
   }
 }
 
+html.motion-off [data-reveal],
+html.motion-off .work-card,
+html.motion-off .clients li,
+html.motion-off .letter {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *,
