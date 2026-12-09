@@ -37,14 +37,14 @@ A modern, interactive personal portfolio built with **HTML, CSS, and JavaScript*
 ```
 portfolio/
 │── index.html
-│── css/style.css
-│── js/main.js
+│── style.css
+│── main.js
 │── assets/
 │   │── avatar.jpg
 │   │── portrait.jpg
 │   │── Haris-Shaikh-CV.pdf
 │   │── favicon.svg
-│   │── logos/
+│   │── rak.png, lodha.svg, oberoi.jpg, and the other developer logos
 │   └── work-*.jpg
 ```
 
